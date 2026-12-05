@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:47:34.591Z",
+  "updatedAt": "2026-12-05T03:52:12.144Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 33,
@@ -54,6 +54,13 @@
       "spreadPercent": 2.19
     },
     {
+      "institution": "Papara",
+      "buy": 6132.72,
+      "sell": 6236.61,
+      "spread": 103.89,
+      "spreadPercent": 1.69
+    },
+    {
       "institution": "Albaraka Türk",
       "buy": 6102.63,
       "sell": 6239.8,
@@ -61,17 +68,10 @@
       "spreadPercent": 2.25
     },
     {
-      "institution": "Papara",
-      "buy": 6137.22,
-      "sell": 6241.14,
-      "spread": 103.92,
-      "spreadPercent": 1.69
-    },
-    {
       "institution": "Hepsipay",
-      "buy": 6137.22,
-      "sell": 6253.62,
-      "spread": 116.4,
+      "buy": 6134.02,
+      "sell": 6250.41,
+      "spread": 116.39,
       "spreadPercent": 1.9
     },
     {
