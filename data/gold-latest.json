@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:52:12.144Z",
+  "updatedAt": "2026-12-05T12:41:12.094Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 33,
@@ -12,25 +12,25 @@
   },
   "bestSell": {
     "institution": "Dünya Katılım",
-    "buy": 6143.55,
+    "buy": 6128.19,
     "sell": 6205.8,
-    "spread": 62.25,
-    "spreadPercent": 1.01
+    "spread": 77.61,
+    "spreadPercent": 1.27
   },
   "bestSpread": {
-    "institution": "Dünya Katılım",
-    "buy": 6143.55,
-    "sell": 6205.8,
-    "spread": 62.25,
-    "spreadPercent": 1.01
+    "institution": "Odacı",
+    "buy": 6258,
+    "sell": 6325,
+    "spread": 67,
+    "spreadPercent": 1.07
   },
   "prices": [
     {
       "institution": "Dünya Katılım",
-      "buy": 6143.55,
+      "buy": 6128.19,
       "sell": 6205.8,
-      "spread": 62.25,
-      "spreadPercent": 1.01
+      "spread": 77.61,
+      "spreadPercent": 1.27
     },
     {
       "institution": "Vakıf Katılım",
@@ -54,13 +54,6 @@
       "spreadPercent": 2.19
     },
     {
-      "institution": "Papara",
-      "buy": 6132.72,
-      "sell": 6236.61,
-      "spread": 103.89,
-      "spreadPercent": 1.69
-    },
-    {
       "institution": "Albaraka Türk",
       "buy": 6102.63,
       "sell": 6239.8,
@@ -68,10 +61,17 @@
       "spreadPercent": 2.25
     },
     {
+      "institution": "Papara",
+      "buy": 6135.89,
+      "sell": 6239.86,
+      "spread": 103.97,
+      "spreadPercent": 1.69
+    },
+    {
       "institution": "Hepsipay",
-      "buy": 6134.02,
-      "sell": 6250.41,
-      "spread": 116.39,
+      "buy": 6135.89,
+      "sell": 6252.34,
+      "spread": 116.45,
       "spreadPercent": 1.9
     },
     {
@@ -174,17 +174,17 @@
     },
     {
       "institution": "Kuveyt Türk",
-      "buy": 5894.01,
-      "sell": 6470.77,
-      "spread": 576.76,
-      "spreadPercent": 9.79
+      "buy": 5887.43,
+      "sell": 6463.46,
+      "spread": 576.03,
+      "spreadPercent": 9.78
     },
     {
       "institution": "Yapıkredi",
-      "buy": 5975.69,
-      "sell": 6478.32,
-      "spread": 502.63,
-      "spreadPercent": 8.41
+      "buy": 5982.31,
+      "sell": 6484.88,
+      "spread": 502.57,
+      "spreadPercent": 8.4
     },
     {
       "institution": "Akbank",
