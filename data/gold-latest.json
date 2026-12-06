@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:38:35.905Z",
+  "updatedAt": "2026-12-06T18:11:44.818Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 33,
@@ -12,10 +12,10 @@
   },
   "bestSell": {
     "institution": "Dünya Katılım",
-    "buy": 6118.68,
+    "buy": 6134.06,
     "sell": 6211.74,
-    "spread": 93.06,
-    "spreadPercent": 1.52
+    "spread": 77.68,
+    "spreadPercent": 1.27
   },
   "bestSpread": {
     "institution": "Odacı",
@@ -27,10 +27,10 @@
   "prices": [
     {
       "institution": "Dünya Katılım",
-      "buy": 6118.68,
+      "buy": 6134.06,
       "sell": 6211.74,
-      "spread": 93.06,
-      "spreadPercent": 1.52
+      "spread": 77.68,
+      "spreadPercent": 1.27
     },
     {
       "institution": "Vakıf Katılım",
@@ -54,13 +54,6 @@
       "spreadPercent": 2.19
     },
     {
-      "institution": "Papara",
-      "buy": 6135.68,
-      "sell": 6239.75,
-      "spread": 104.07,
-      "spreadPercent": 1.7
-    },
-    {
       "institution": "Albaraka Türk",
       "buy": 6102.63,
       "sell": 6239.8,
@@ -68,10 +61,17 @@
       "spreadPercent": 2.25
     },
     {
+      "institution": "Papara",
+      "buy": 6135.73,
+      "sell": 6239.82,
+      "spread": 104.09,
+      "spreadPercent": 1.7
+    },
+    {
       "institution": "Hepsipay",
-      "buy": 6135.68,
-      "sell": 6252.23,
-      "spread": 116.55,
+      "buy": 6136.43,
+      "sell": 6253.02,
+      "spread": 116.59,
       "spreadPercent": 1.9
     },
     {
@@ -152,6 +152,13 @@
       "spreadPercent": 5.83
     },
     {
+      "institution": "Kuveyt Türk",
+      "buy": 5835.48,
+      "sell": 6414.5,
+      "spread": 579.02,
+      "spreadPercent": 9.92
+    },
+    {
       "institution": "Altınkaynak",
       "buy": 6263,
       "sell": 6435,
@@ -171,13 +178,6 @@
       "sell": 6458.18,
       "spread": 484.76,
       "spreadPercent": 8.12
-    },
-    {
-      "institution": "Kuveyt Türk",
-      "buy": 5891.87,
-      "sell": 6471.42,
-      "spread": 579.55,
-      "spreadPercent": 9.84
     },
     {
       "institution": "Yapıkredi",
@@ -216,9 +216,9 @@
     },
     {
       "institution": "HSBC",
-      "buy": 6049.32,
-      "sell": 6676.04,
-      "spread": 626.72,
+      "buy": 6050.01,
+      "sell": 6676.93,
+      "spread": 626.92,
       "spreadPercent": 10.36
     },
     {
