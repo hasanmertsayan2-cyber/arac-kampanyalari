@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:56:27.185Z",
+  "updatedAt": "2026-12-06T09:38:35.905Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 33,
@@ -11,11 +11,11 @@
     "spreadPercent": 2.75
   },
   "bestSell": {
-    "institution": "Vakıf Katılım",
-    "buy": 6101.2,
-    "sell": 6212.02,
-    "spread": 110.82,
-    "spreadPercent": 1.82
+    "institution": "Dünya Katılım",
+    "buy": 6118.68,
+    "sell": 6211.74,
+    "spread": 93.06,
+    "spreadPercent": 1.52
   },
   "bestSpread": {
     "institution": "Odacı",
@@ -26,18 +26,18 @@
   },
   "prices": [
     {
+      "institution": "Dünya Katılım",
+      "buy": 6118.68,
+      "sell": 6211.74,
+      "spread": 93.06,
+      "spreadPercent": 1.52
+    },
+    {
       "institution": "Vakıf Katılım",
       "buy": 6101.2,
       "sell": 6212.02,
       "spread": 110.82,
       "spreadPercent": 1.82
-    },
-    {
-      "institution": "Dünya Katılım",
-      "buy": 6119.31,
-      "sell": 6212.24,
-      "spread": 92.93,
-      "spreadPercent": 1.52
     },
     {
       "institution": "Misyon Bank",
@@ -55,9 +55,9 @@
     },
     {
       "institution": "Papara",
-      "buy": 6135.44,
-      "sell": 6239.47,
-      "spread": 104.03,
+      "buy": 6135.68,
+      "sell": 6239.75,
+      "spread": 104.07,
       "spreadPercent": 1.7
     },
     {
@@ -69,9 +69,9 @@
     },
     {
       "institution": "Hepsipay",
-      "buy": 6135.44,
-      "sell": 6251.95,
-      "spread": 116.51,
+      "buy": 6135.68,
+      "sell": 6252.23,
+      "spread": 116.55,
       "spreadPercent": 1.9
     },
     {
