@@ -1,260 +1,260 @@
 {
-  "updatedAt": "2026-12-07T00:09:54.133Z",
+  "updatedAt": "2026-12-07T07:55:54.369Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 33,
   "bestBuy": {
     "institution": "Odacı",
-    "buy": 6277,
-    "sell": 6347,
-    "spread": 70,
-    "spreadPercent": 1.11
+    "buy": 6205,
+    "sell": 6265,
+    "spread": 60,
+    "spreadPercent": 0.97
   },
   "bestSell": {
     "institution": "Misyon Bank",
-    "buy": 6175.46,
-    "sell": 6248.42,
-    "spread": 72.96,
-    "spreadPercent": 1.25
+    "buy": 6126.5,
+    "sell": 6169.64,
+    "spread": 43.14,
+    "spreadPercent": 0.7
   },
   "bestSpread": {
-    "institution": "Dünya Katılım",
-    "buy": 6207.99,
-    "sell": 6250.6,
-    "spread": 42.61,
-    "spreadPercent": 0.7
+    "institution": "ON Dijital",
+    "buy": 6167.48,
+    "sell": 6192.27,
+    "spread": 24.79,
+    "spreadPercent": 0.4
   },
   "prices": [
     {
       "institution": "Misyon Bank",
-      "buy": 6175.46,
-      "sell": 6248.42,
-      "spread": 72.96,
-      "spreadPercent": 1.25
-    },
-    {
-      "institution": "Dünya Katılım",
-      "buy": 6207.99,
-      "sell": 6250.6,
-      "spread": 42.61,
+      "buy": 6126.5,
+      "sell": 6169.64,
+      "spread": 43.14,
       "spreadPercent": 0.7
     },
     {
+      "institution": "Emlak Katılım",
+      "buy": 6114.62,
+      "sell": 6170.98,
+      "spread": 56.36,
+      "spreadPercent": 0.92
+    },
+    {
+      "institution": "Dünya Katılım",
+      "buy": 6132.65,
+      "sell": 6172.92,
+      "spread": 40.27,
+      "spreadPercent": 0.66
+    },
+    {
       "institution": "Vakıf Katılım",
-      "buy": 6156.95,
-      "sell": 6268.78,
-      "spread": 111.83,
-      "spreadPercent": 1.82
-    },
-    {
-      "institution": "Papara",
-      "buy": 6172.07,
-      "sell": 6276.71,
-      "spread": 104.64,
-      "spreadPercent": 1.7
-    },
-    {
-      "institution": "Getirfinans",
-      "buy": 6230.46,
-      "sell": 6286.25,
-      "spread": 55.79,
+      "buy": 6118.99,
+      "sell": 6174.31,
+      "spread": 55.32,
       "spreadPercent": 0.9
     },
     {
-      "institution": "DestekBank",
-      "buy": 6153.97,
-      "sell": 6287.22,
-      "spread": 133.25,
-      "spreadPercent": 2.17
-    },
-    {
-      "institution": "Hepsipay",
-      "buy": 6172.34,
-      "sell": 6289.54,
-      "spread": 117.2,
-      "spreadPercent": 1.9
-    },
-    {
-      "institution": "Albaraka Türk",
-      "buy": 6151.87,
-      "sell": 6291.88,
-      "spread": 140.01,
-      "spreadPercent": 2.28
-    },
-    {
-      "institution": "Emlak Katılım",
-      "buy": 5305.37,
-      "sell": 6299.58,
-      "spread": 994.21,
-      "spreadPercent": 18.78
-    },
-    {
       "institution": "HadiBank",
-      "buy": 6167.14,
-      "sell": 6305.75,
-      "spread": 138.61,
-      "spreadPercent": 2.25
+      "buy": 6127.53,
+      "sell": 6182.28,
+      "spread": 54.75,
+      "spreadPercent": 0.89
     },
     {
       "institution": "Hayat Finans",
-      "buy": 6198.54,
-      "sell": 6319.52,
-      "spread": 120.98,
-      "spreadPercent": 1.98
+      "buy": 6141.91,
+      "sell": 6184.93,
+      "spread": 43.02,
+      "spreadPercent": 0.7
     },
     {
       "institution": "ON Dijital",
-      "buy": 6196.95,
-      "sell": 6326.43,
-      "spread": 129.48,
-      "spreadPercent": 2.09
+      "buy": 6167.48,
+      "sell": 6192.27,
+      "spread": 24.79,
+      "spreadPercent": 0.4
     },
     {
-      "institution": "Odacı",
-      "buy": 6277,
-      "sell": 6347,
-      "spread": 70,
-      "spreadPercent": 1.11
-    },
-    {
-      "institution": "Türkiye Finans",
-      "buy": 6159.55,
-      "sell": 6356.45,
-      "spread": 196.9,
-      "spreadPercent": 3.21
-    },
-    {
-      "institution": "Kapalıçarşı",
-      "buy": 6271.26,
-      "sell": 6359.16,
-      "spread": 87.9,
-      "spreadPercent": 1.4
-    },
-    {
-      "institution": "Harem",
-      "buy": 6271.4,
-      "sell": 6359.31,
-      "spread": 87.91,
-      "spreadPercent": 1.4
-    },
-    {
-      "institution": "Denizbank",
-      "buy": 6017.96,
-      "sell": 6359.79,
-      "spread": 341.83,
-      "spreadPercent": 5.68
-    },
-    {
-      "institution": "Garanti BBVA",
-      "buy": 5952.42,
-      "sell": 6370.43,
-      "spread": 418.01,
-      "spreadPercent": 7.02
-    },
-    {
-      "institution": "Altınkaynak",
-      "buy": 6229,
-      "sell": 6385,
-      "spread": 156,
-      "spreadPercent": 2.5
-    },
-    {
-      "institution": "Odeabank",
-      "buy": 6071.36,
-      "sell": 6421.36,
-      "spread": 350,
-      "spreadPercent": 5.78
-    },
-    {
-      "institution": "Yapıkredi",
-      "buy": 6048.98,
-      "sell": 6427.19,
-      "spread": 378.21,
-      "spreadPercent": 6.26
-    },
-    {
-      "institution": "Kuveyt Türk",
-      "buy": 5885.48,
-      "sell": 6449.19,
-      "spread": 563.71,
-      "spreadPercent": 9.6
-    },
-    {
-      "institution": "Enpara",
-      "buy": 6091.55,
-      "sell": 6451.23,
-      "spread": 359.68,
-      "spreadPercent": 5.91
-    },
-    {
-      "institution": "ING Bank",
-      "buy": 6054.32,
-      "sell": 6488.93,
-      "spread": 434.61,
-      "spreadPercent": 7.15
-    },
-    {
-      "institution": "QNB Finansbank",
-      "buy": 5977.62,
-      "sell": 6489.85,
-      "spread": 512.23,
-      "spreadPercent": 8.55
-    },
-    {
-      "institution": "Akbank",
-      "buy": 6105.51,
-      "sell": 6595.34,
-      "spread": 489.83,
-      "spreadPercent": 8.03
-    },
-    {
-      "institution": "Halkbank",
-      "buy": 5720.26,
-      "sell": 6615.76,
-      "spread": 895.5,
-      "spreadPercent": 15.65
-    },
-    {
-      "institution": "Vakıfbank",
-      "buy": 5766.49,
-      "sell": 6663.49,
-      "spread": 897,
-      "spreadPercent": 15.56
-    },
-    {
-      "institution": "HSBC",
-      "buy": 6111.38,
-      "sell": 6696.49,
-      "spread": 585.11,
-      "spreadPercent": 9.58
-    },
-    {
-      "institution": "CEPTETEB",
-      "buy": 5501.61,
-      "sell": 6712.94,
-      "spread": 1211.33,
-      "spreadPercent": 22.02
-    },
-    {
-      "institution": "Ziraat Dinamik",
-      "buy": 5932.21,
-      "sell": 6797.32,
-      "spread": 865.11,
-      "spreadPercent": 14.58
+      "institution": "Papara",
+      "buy": 6092.59,
+      "sell": 6195.89,
+      "spread": 103.3,
+      "spreadPercent": 1.7
     },
     {
       "institution": "Anadolubank",
-      "buy": 5610.09,
-      "sell": 6811.97,
-      "spread": 1201.88,
-      "spreadPercent": 21.42
+      "buy": 6095.57,
+      "sell": 6196.33,
+      "spread": 100.76,
+      "spreadPercent": 1.65
+    },
+    {
+      "institution": "Albaraka Türk",
+      "buy": 6084.4,
+      "sell": 6197.08,
+      "spread": 112.68,
+      "spreadPercent": 1.85
+    },
+    {
+      "institution": "Kuveyt Türk",
+      "buy": 6042.72,
+      "sell": 6202.81,
+      "spread": 160.09,
+      "spreadPercent": 2.65
+    },
+    {
+      "institution": "Getirfinans",
+      "buy": 6149.78,
+      "sell": 6204.47,
+      "spread": 54.69,
+      "spreadPercent": 0.89
+    },
+    {
+      "institution": "Hepsipay",
+      "buy": 6092.23,
+      "sell": 6207.91,
+      "spread": 115.68,
+      "spreadPercent": 1.9
+    },
+    {
+      "institution": "DestekBank",
+      "buy": 6078.63,
+      "sell": 6210.32,
+      "spread": 131.69,
+      "spreadPercent": 2.17
+    },
+    {
+      "institution": "Ziraat Dinamik",
+      "buy": 6092.99,
+      "sell": 6216.02,
+      "spread": 123.03,
+      "spreadPercent": 2.02
+    },
+    {
+      "institution": "Enpara",
+      "buy": 6103.07,
+      "sell": 6226.19,
+      "spread": 123.12,
+      "spreadPercent": 2.02
+    },
+    {
+      "institution": "Vakıfbank",
+      "buy": 6106.56,
+      "sell": 6229.16,
+      "spread": 122.6,
+      "spreadPercent": 2.01
+    },
+    {
+      "institution": "Odeabank",
+      "buy": 6129.71,
+      "sell": 6229.71,
+      "spread": 100,
+      "spreadPercent": 1.63
+    },
+    {
+      "institution": "QNB Finansbank",
+      "buy": 6059.21,
+      "sell": 6245.37,
+      "spread": 186.16,
+      "spreadPercent": 3.07
+    },
+    {
+      "institution": "CEPTETEB",
+      "buy": 6055.43,
+      "sell": 6259.61,
+      "spread": 204.18,
+      "spreadPercent": 3.37
+    },
+    {
+      "institution": "Denizbank",
+      "buy": 6093.44,
+      "sell": 6264.21,
+      "spread": 170.77,
+      "spreadPercent": 2.8
+    },
+    {
+      "institution": "Odacı",
+      "buy": 6205,
+      "sell": 6265,
+      "spread": 60,
+      "spreadPercent": 0.97
+    },
+    {
+      "institution": "Yapıkredi",
+      "buy": 6088.94,
+      "sell": 6269.71,
+      "spread": 180.77,
+      "spreadPercent": 2.97
+    },
+    {
+      "institution": "Halkbank",
+      "buy": 6092.12,
+      "sell": 6276.73,
+      "spread": 184.61,
+      "spreadPercent": 3.03
+    },
+    {
+      "institution": "Akbank",
+      "buy": 6037.09,
+      "sell": 6277.41,
+      "spread": 240.32,
+      "spreadPercent": 3.98
+    },
+    {
+      "institution": "Kapalıçarşı",
+      "buy": 6188.07,
+      "sell": 6277.75,
+      "spread": 89.68,
+      "spreadPercent": 1.45
+    },
+    {
+      "institution": "Harem",
+      "buy": 6188.07,
+      "sell": 6277.75,
+      "spread": 89.68,
+      "spreadPercent": 1.45
+    },
+    {
+      "institution": "Türkiye Finans",
+      "buy": 6084.89,
+      "sell": 6280.76,
+      "spread": 195.87,
+      "spreadPercent": 3.22
+    },
+    {
+      "institution": "Garanti BBVA",
+      "buy": 6094.46,
+      "sell": 6281.72,
+      "spread": 187.26,
+      "spreadPercent": 3.07
     },
     {
       "institution": "Ziraat Katılım",
-      "buy": 5428.38,
-      "sell": 6845.33,
-      "spread": 1416.95,
-      "spreadPercent": 26.1
+      "buy": 6113.49,
+      "sell": 6307.41,
+      "spread": 193.92,
+      "spreadPercent": 3.17
+    },
+    {
+      "institution": "ING Bank",
+      "buy": 6055.35,
+      "sell": 6357.05,
+      "spread": 301.7,
+      "spreadPercent": 4.98
+    },
+    {
+      "institution": "Altınkaynak",
+      "buy": 6184,
+      "sell": 6360,
+      "spread": 176,
+      "spreadPercent": 2.85
+    },
+    {
+      "institution": "HSBC",
+      "buy": 6084.27,
+      "sell": 6529.79,
+      "spread": 445.52,
+      "spreadPercent": 7.32
     }
   ]
 }
