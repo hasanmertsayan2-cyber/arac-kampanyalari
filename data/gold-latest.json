@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:48:26.997Z",
+  "updatedAt": "2026-12-12T22:46:19.620Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 31,
@@ -34,9 +34,9 @@
     },
     {
       "institution": "Dünya Katılım",
-      "buy": 6062.45,
-      "sell": 6125.48,
-      "spread": 63.03,
+      "buy": 6068.87,
+      "sell": 6131.84,
+      "spread": 62.97,
       "spreadPercent": 1.04
     },
     {
@@ -61,6 +61,13 @@
       "spreadPercent": 2.23
     },
     {
+      "institution": "Hepsipay",
+      "buy": 6002.48,
+      "sell": 6197.57,
+      "spread": 195.09,
+      "spreadPercent": 3.25
+    },
+    {
       "institution": "HadiBank",
       "buy": 6077.9,
       "sell": 6200.07,
@@ -73,13 +80,6 @@
       "sell": 6201,
       "spread": -31,
       "spreadPercent": -0.5
-    },
-    {
-      "institution": "Hepsipay",
-      "buy": 6006.34,
-      "sell": 6201.36,
-      "spread": 195.02,
-      "spreadPercent": 3.25
     },
     {
       "institution": "Türkiye Finans",
@@ -97,9 +97,9 @@
     },
     {
       "institution": "Emlak Katılım",
-      "buy": 5216.44,
-      "sell": 6223.42,
-      "spread": 1006.98,
+      "buy": 5216.2,
+      "sell": 6223.16,
+      "spread": 1006.96,
       "spreadPercent": 19.3
     },
     {
@@ -125,9 +125,9 @@
     },
     {
       "institution": "Garanti BBVA",
-      "buy": 5901.35,
-      "sell": 6315.56,
-      "spread": 414.21,
+      "buy": 5898.52,
+      "sell": 6312.79,
+      "spread": 414.27,
       "spreadPercent": 7.02
     },
     {
@@ -145,18 +145,18 @@
       "spreadPercent": 1.56
     },
     {
-      "institution": "Kuveyt Türk",
-      "buy": 5778.39,
-      "sell": 6351.28,
-      "spread": 572.89,
-      "spreadPercent": 9.91
+      "institution": "ING Bank",
+      "buy": 5893.67,
+      "sell": 6354.98,
+      "spread": 461.31,
+      "spreadPercent": 7.83
     },
     {
-      "institution": "ING Bank",
-      "buy": 5879.21,
-      "sell": 6358.13,
-      "spread": 478.92,
-      "spreadPercent": 8.15
+      "institution": "Kuveyt Türk",
+      "buy": 5782.87,
+      "sell": 6359.75,
+      "spread": 576.88,
+      "spreadPercent": 9.98
     },
     {
       "institution": "QNB Finansbank",
@@ -181,10 +181,10 @@
     },
     {
       "institution": "HSBC",
-      "buy": 5966.89,
-      "sell": 6601.6,
-      "spread": 634.71,
-      "spreadPercent": 10.64
+      "buy": 5973.84,
+      "sell": 6607.92,
+      "spread": 634.08,
+      "spreadPercent": 10.61
     },
     {
       "institution": "Vakıfbank",
@@ -237,10 +237,10 @@
     },
     {
       "institution": "ON Dijital",
-      "buy": 5721.85,
-      "sell": 7049.07,
-      "spread": 1327.22,
-      "spreadPercent": 23.2
+      "buy": 5728.22,
+      "sell": 7056.11,
+      "spread": 1327.89,
+      "spreadPercent": 23.18
     }
   ]
 }
