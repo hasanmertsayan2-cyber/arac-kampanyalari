@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:46:19.620Z",
+  "updatedAt": "2026-12-13T09:48:01.764Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 31,
@@ -34,9 +34,9 @@
     },
     {
       "institution": "Dünya Katılım",
-      "buy": 6068.87,
-      "sell": 6131.84,
-      "spread": 62.97,
+      "buy": 6068.21,
+      "sell": 6131.3,
+      "spread": 63.09,
       "spreadPercent": 1.04
     },
     {
@@ -61,18 +61,18 @@
       "spreadPercent": 2.23
     },
     {
-      "institution": "Hepsipay",
-      "buy": 6002.48,
-      "sell": 6197.57,
-      "spread": 195.09,
-      "spreadPercent": 3.25
-    },
-    {
       "institution": "HadiBank",
       "buy": 6077.9,
       "sell": 6200.07,
       "spread": 122.17,
       "spreadPercent": 2.01
+    },
+    {
+      "institution": "Hepsipay",
+      "buy": 6005.83,
+      "sell": 6200.92,
+      "spread": 195.09,
+      "spreadPercent": 3.25
     },
     {
       "institution": "Odacı",
@@ -146,10 +146,10 @@
     },
     {
       "institution": "ING Bank",
-      "buy": 5893.67,
-      "sell": 6354.98,
-      "spread": 461.31,
-      "spreadPercent": 7.83
+      "buy": 5883.27,
+      "sell": 6348.6,
+      "spread": 465.33,
+      "spreadPercent": 7.91
     },
     {
       "institution": "Kuveyt Türk",
