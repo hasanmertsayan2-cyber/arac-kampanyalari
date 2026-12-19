@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:02:28.241Z",
+  "updatedAt": "2026-12-19T07:39:50.408Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 32,
@@ -13,8 +13,8 @@
   "bestSell": {
     "institution": "Dünya Katılım",
     "buy": 5972.37,
-    "sell": 6030.53,
-    "spread": 58.16,
+    "sell": 6030.52,
+    "spread": 58.15,
     "spreadPercent": 0.97
   },
   "bestSpread": {
@@ -28,8 +28,8 @@
     {
       "institution": "Dünya Katılım",
       "buy": 5972.37,
-      "sell": 6030.53,
-      "spread": 58.16,
+      "sell": 6030.52,
+      "spread": 58.15,
       "spreadPercent": 0.97
     },
     {
@@ -83,9 +83,9 @@
     },
     {
       "institution": "Hepsipay",
-      "buy": 5927.95,
-      "sell": 6121.29,
-      "spread": 193.34,
+      "buy": 5933.21,
+      "sell": 6126.63,
+      "spread": 193.42,
       "spreadPercent": 3.26
     },
     {
@@ -118,8 +118,8 @@
     },
     {
       "institution": "Odeabank",
-      "buy": 5853.39,
-      "sell": 6203.39,
+      "buy": 5853.38,
+      "sell": 6203.38,
       "spread": 350,
       "spreadPercent": 5.98
     },
@@ -145,18 +145,18 @@
       "spreadPercent": 7.02
     },
     {
+      "institution": "Kuveyt Türk",
+      "buy": 5694.85,
+      "sell": 6254.83,
+      "spread": 559.98,
+      "spreadPercent": 9.83
+    },
+    {
       "institution": "ING Bank",
       "buy": 5788.54,
       "sell": 6261.48,
       "spread": 472.94,
       "spreadPercent": 8.17
-    },
-    {
-      "institution": "Kuveyt Türk",
-      "buy": 5701.19,
-      "sell": 6261.88,
-      "spread": 560.69,
-      "spreadPercent": 9.83
     },
     {
       "institution": "QNB Finansbank",
@@ -224,8 +224,8 @@
     {
       "institution": "Getirfinans",
       "buy": 5855.52,
-      "sell": 6590.33,
-      "spread": 734.81,
+      "sell": 6590.32,
+      "spread": 734.8,
       "spreadPercent": 12.55
     },
     {
@@ -245,8 +245,8 @@
     {
       "institution": "ON Dijital",
       "buy": 5629.52,
-      "sell": 6956.94,
-      "spread": 1327.42,
+      "sell": 6956.93,
+      "spread": 1327.41,
       "spreadPercent": 23.58
     }
   ]
