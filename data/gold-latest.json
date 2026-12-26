@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:15:31.332Z",
+  "updatedAt": "2026-12-26T03:00:17.189Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 32,
@@ -54,25 +54,11 @@
       "spreadPercent": 2.94
     },
     {
-      "institution": "Albaraka Türk",
-      "buy": 5900.44,
-      "sell": 6095.21,
-      "spread": 194.77,
-      "spreadPercent": 3.3
-    },
-    {
       "institution": "Odacı",
       "buy": 6054,
       "sell": 6098,
       "spread": 44,
       "spreadPercent": 0.73
-    },
-    {
-      "institution": "Hepsipay",
-      "buy": 5907.63,
-      "sell": 6099.55,
-      "spread": 191.92,
-      "spreadPercent": 3.25
     },
     {
       "institution": "Anadolubank",
@@ -89,6 +75,13 @@
       "spreadPercent": 2.32
     },
     {
+      "institution": "Hepsipay",
+      "buy": 5916.75,
+      "sell": 6108.95,
+      "spread": 192.2,
+      "spreadPercent": 3.25
+    },
+    {
       "institution": "Kapalıçarşı",
       "buy": 6020.52,
       "sell": 6111.01,
@@ -101,6 +94,13 @@
       "sell": 6111.01,
       "spread": 90.49,
       "spreadPercent": 1.5
+    },
+    {
+      "institution": "Albaraka Türk",
+      "buy": 5888.9,
+      "sell": 6122.23,
+      "spread": 233.33,
+      "spreadPercent": 3.96
     },
     {
       "institution": "HadiBank",
