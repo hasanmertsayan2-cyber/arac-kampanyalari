@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:50:51.657Z",
+  "updatedAt": "2026-12-27T20:10:46.411Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 32,
@@ -61,18 +61,18 @@
       "spreadPercent": 0.73
     },
     {
+      "institution": "Hayat Finans",
+      "buy": 5962.73,
+      "sell": 6098.14,
+      "spread": 135.41,
+      "spreadPercent": 2.27
+    },
+    {
       "institution": "Anadolubank",
       "buy": 5700,
       "sell": 6100,
       "spread": 400,
       "spreadPercent": 7.02
-    },
-    {
-      "institution": "Hayat Finans",
-      "buy": 5962.4,
-      "sell": 6100.75,
-      "spread": 138.35,
-      "spreadPercent": 2.32
     },
     {
       "institution": "Kapalıçarşı",
@@ -90,17 +90,17 @@
     },
     {
       "institution": "Hepsipay",
-      "buy": 5924.15,
-      "sell": 6116.51,
-      "spread": 192.36,
+      "buy": 5923.87,
+      "sell": 6116.12,
+      "spread": 192.25,
       "spreadPercent": 3.25
     },
     {
       "institution": "Albaraka Türk",
-      "buy": 5888.9,
-      "sell": 6122.23,
-      "spread": 233.33,
-      "spreadPercent": 3.96
+      "buy": 5883.13,
+      "sell": 6136.92,
+      "spread": 253.79,
+      "spreadPercent": 4.31
     },
     {
       "institution": "HadiBank",
@@ -125,8 +125,8 @@
     },
     {
       "institution": "Odeabank",
-      "buy": 5846.03,
-      "sell": 6196.03,
+      "buy": 5846.36,
+      "sell": 6196.36,
       "spread": 350,
       "spreadPercent": 5.99
     },
@@ -139,9 +139,9 @@
     },
     {
       "institution": "Kuveyt Türk",
-      "buy": 5680.82,
-      "sell": 6221.28,
-      "spread": 540.46,
+      "buy": 5677.83,
+      "sell": 6218.01,
+      "spread": 540.18,
       "spreadPercent": 9.51
     },
     {
@@ -202,8 +202,8 @@
     },
     {
       "institution": "HSBC",
-      "buy": 5880.37,
-      "sell": 6502.5,
+      "buy": 5879.47,
+      "sell": 6501.6,
       "spread": 622.13,
       "spreadPercent": 10.58
     },
@@ -244,10 +244,10 @@
     },
     {
       "institution": "Emlak Katılım",
-      "buy": 5159.14,
-      "sell": 6860.44,
-      "spread": 1701.3,
-      "spreadPercent": 32.98
+      "buy": 5159.48,
+      "sell": 6857.56,
+      "spread": 1698.08,
+      "spreadPercent": 32.91
     }
   ]
 }
