@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:14:33.676Z",
+  "updatedAt": "2027-01-01T18:12:18.757Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 31,
@@ -42,8 +42,8 @@
     {
       "institution": "Vakıf Katılım",
       "buy": 5849.16,
-      "sell": 5969.1,
-      "spread": 119.94,
+      "sell": 5969.11,
+      "spread": 119.95,
       "spreadPercent": 2.05
     },
     {
@@ -52,13 +52,6 @@
       "sell": 5982.56,
       "spread": 150.57,
       "spreadPercent": 2.58
-    },
-    {
-      "institution": "Odeabank",
-      "buy": 5899.51,
-      "sell": 5999.51,
-      "spread": 100,
-      "spreadPercent": 1.7
     },
     {
       "institution": "Albaraka Türk",
@@ -70,15 +63,15 @@
     {
       "institution": "Hayat Finans",
       "buy": 5888.67,
-      "sell": 6004.48,
-      "spread": 115.81,
+      "sell": 6004.5,
+      "spread": 115.83,
       "spreadPercent": 1.97
     },
     {
       "institution": "Hepsipay",
-      "buy": 5862.29,
-      "sell": 6052.67,
-      "spread": 190.38,
+      "buy": 5858.86,
+      "sell": 6049.15,
+      "spread": 190.29,
       "spreadPercent": 3.25
     },
     {
@@ -91,8 +84,8 @@
     {
       "institution": "Kuveyt Türk",
       "buy": 5537.85,
-      "sell": 6077.28,
-      "spread": 539.43,
+      "sell": 6077.29,
+      "spread": 539.44,
       "spreadPercent": 9.74
     },
     {
@@ -122,6 +115,13 @@
       "sell": 6099.45,
       "spread": 322.89,
       "spreadPercent": 5.59
+    },
+    {
+      "institution": "Odeabank",
+      "buy": 5775,
+      "sell": 6125,
+      "spread": 350,
+      "spreadPercent": 6.06
     },
     {
       "institution": "QNB Finansbank",
@@ -170,7 +170,7 @@
       "buy": 5786.99,
       "sell": 6205.25,
       "spread": 418.26,
-      "spreadPercent": 6.91
+      "spreadPercent": 7.23
     },
     {
       "institution": "Yapıkredi",
@@ -237,9 +237,9 @@
     },
     {
       "institution": "HSBC",
-      "buy": 5780.24,
-      "sell": 7142.41,
-      "spread": 1362.17,
+      "buy": 5780.2,
+      "sell": 7142.49,
+      "spread": 1362.29,
       "spreadPercent": 23.57
     }
   ]
