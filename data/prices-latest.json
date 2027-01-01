@@ -1,488 +1,475 @@
 {
-  "updatedAt": "2026-12-31T15:48:12.865Z",
-  "count": 361,
+  "updatedAt": "2027-01-01T16:07:17.994Z",
+  "count": 340,
   "brands": 14,
   "prices": [
     {
       "brand": "Toyota",
       "model": "Corolla",
       "version": "1.5 Vision Plus Multidrive S",
-      "listPrice": 2554000,
-      "campaignPrice": 1973500,
+      "listPrice": 2605000,
+      "campaignPrice": 1799000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2545500,
-      "previousCampaignPrice": 1965000,
+      "previousListPrice": 2554000,
+      "previousCampaignPrice": 1973500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla",
       "version": "1.5 Dream Multidrive S",
-      "listPrice": 2762000,
-      "campaignPrice": 2158500,
+      "listPrice": 2817000,
+      "campaignPrice": 2200000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2753500,
-      "previousCampaignPrice": 2150000,
+      "previousListPrice": 2762000,
+      "previousCampaignPrice": 2158500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
-    },
-    {
-      "brand": "Toyota",
-      "model": "Corolla",
-      "version": "1.5 Dream X-Pack Multidrive S",
-      "listPrice": 2913500,
-      "campaignPrice": 2283500,
-      "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2905000,
-      "previousCampaignPrice": 2275000,
-      "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla",
       "version": "1.5 Flame X-Pack Multidrive S",
-      "listPrice": 3134500,
-      "campaignPrice": 2296500,
+      "listPrice": 3197000,
+      "campaignPrice": 2340000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3126000,
-      "previousCampaignPrice": 2335000,
+      "previousListPrice": 3134500,
+      "previousCampaignPrice": 2296500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla",
       "version": "1.5 Passion X-Pack Multidrive S",
-      "listPrice": 3306000,
-      "campaignPrice": 2388000,
+      "listPrice": 3372000,
+      "campaignPrice": 2535000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3297500,
-      "previousCampaignPrice": 2630000,
+      "previousListPrice": 3306000,
+      "previousCampaignPrice": 2388000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla",
       "version": "Liste ı",
-      "listPrice": 2554000,
+      "listPrice": 2605000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2545500,
+      "previousListPrice": 2554000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla",
       "version": "Standart",
-      "listPrice": 1973500,
+      "listPrice": 1799000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1965000,
+      "previousListPrice": 1973500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hybrid",
       "version": "1.8 Hybrid Dream e-CVT",
-      "listPrice": 2976000,
+      "listPrice": 3035500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2968000,
+      "previousListPrice": 2976000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
-    },
-    {
-      "brand": "Toyota",
-      "model": "Corolla Hybrid",
-      "version": "1.8 Hybrid Dream-X-Pack e-CVT",
-      "listPrice": 3061000,
-      "campaignPrice": 2548000,
-      "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3053000,
-      "previousCampaignPrice": 2540000,
-      "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hybrid",
       "version": "1.8 Hybrid Flame X-Pack e-CVT",
-      "listPrice": 3305000,
-      "campaignPrice": 2566500,
+      "listPrice": 3371000,
+      "campaignPrice": 2777500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3297000,
-      "previousCampaignPrice": 2775000,
+      "previousListPrice": 3305000,
+      "previousCampaignPrice": 2566500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hybrid",
-      "version": "1.8 Hybrid Dream X-Pack e-CVT",
-      "listPrice": 1505669,
-      "campaignPrice": null,
+      "version": "1.8 Hybrid Passion X-Pack e-CVT",
+      "listPrice": 3698500,
+      "campaignPrice": 3105000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1500963,
+      "previousListPrice": null,
       "previousCampaignPrice": null,
-      "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "firstSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hybrid",
       "version": "Hybrid'e Özel ÖTV Oranı ile",
-      "listPrice": 2976000,
+      "listPrice": 3035500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2968000,
+      "previousListPrice": 2976000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hybrid",
       "version": "Standart",
-      "listPrice": 2548000,
+      "listPrice": 2777500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2540000,
+      "previousListPrice": 2548000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Cross Hybrid",
       "version": "1.8 Hybrid Flame e-CVT",
-      "listPrice": 3422000,
-      "campaignPrice": 2907500,
+      "listPrice": 3490500,
+      "campaignPrice": 2965500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3413000,
-      "previousCampaignPrice": 2899000,
+      "previousListPrice": 3422000,
+      "previousCampaignPrice": 2907500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Cross Hybrid",
       "version": "1.8 Hybrid Passion e-CVT",
-      "listPrice": 3524000,
-      "campaignPrice": 2998500,
+      "listPrice": 3558500,
+      "campaignPrice": 3028000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3515000,
-      "previousCampaignPrice": 2990000,
+      "previousListPrice": 3524000,
+      "previousCampaignPrice": 2998500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Cross Hybrid",
       "version": "1.8 Hybrid Passion X-Pack e-CVT",
-      "listPrice": 4301500,
-      "campaignPrice": 3658500,
+      "listPrice": 4387500,
+      "campaignPrice": 3731500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 4293000,
-      "previousCampaignPrice": 3650000,
+      "previousListPrice": 4301500,
+      "previousCampaignPrice": 3658500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Cross Hybrid",
       "version": "Hybrid'e Özel ÖTV Oranı ile",
-      "listPrice": 3422000,
+      "listPrice": 3490500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3413000,
+      "previousListPrice": 3422000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Cross Hybrid",
       "version": "Standart",
-      "listPrice": 2907500,
+      "listPrice": 2965500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2899000,
+      "previousListPrice": 2907500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Toyota C-HR Hybrid",
       "version": "1.8 Hybrid Flame e-CVT***",
-      "listPrice": 2867000,
-      "campaignPrice": 2290000,
+      "listPrice": 2872500,
+      "campaignPrice": 2295500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2859000,
+      "previousListPrice": 2867000,
       "previousCampaignPrice": 2290000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Toyota C-HR Hybrid",
       "version": "1.8 Hybrid Passion e-CVT",
-      "listPrice": 3120000,
-      "campaignPrice": 2566500,
+      "listPrice": 3125500,
+      "campaignPrice": 2572000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3112000,
-      "previousCampaignPrice": 2873000,
+      "previousListPrice": 3120000,
+      "previousCampaignPrice": 2566500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Toyota C-HR Hybrid",
       "version": "1.8 Hybrid Passion X-Sport e-CVT",
-      "listPrice": 3497000,
-      "campaignPrice": 3203500,
+      "listPrice": 3502500,
+      "campaignPrice": 3209000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3419000,
-      "previousCampaignPrice": 3132000,
+      "previousListPrice": 3497000,
+      "previousCampaignPrice": 3203500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Toyota C-HR Hybrid",
       "version": "1.8 Hybrid GR SPORT e-CVT",
-      "listPrice": 3658000,
-      "campaignPrice": 3381500,
+      "listPrice": 3663500,
+      "campaignPrice": 3387000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3577000,
-      "previousCampaignPrice": 3307000,
+      "previousListPrice": 3658000,
+      "previousCampaignPrice": 3381500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Toyota C-HR Hybrid",
+      "version": "1.8 Hybrid Passion X Sport e-CVT",
+      "listPrice": 1792592,
+      "campaignPrice": null,
+      "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
+      "previousListPrice": null,
+      "previousCampaignPrice": null,
+      "firstSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Toyota C-HR Hybrid",
       "version": "Hybrid'e Özel ÖTV Oranı ile",
-      "listPrice": 2867000,
+      "listPrice": 2872500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2859000,
+      "previousListPrice": 2867000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Toyota C-HR Hybrid",
       "version": "Standart",
-      "listPrice": 2290000,
+      "listPrice": 2295500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2400000,
+      "previousListPrice": 2290000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-11-01T14:34:11.295Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hatchback Hybrid",
       "version": "1.8 Hybrid Flame e-CVT",
-      "listPrice": 2968000,
-      "campaignPrice": 2328000,
+      "listPrice": 2980500,
+      "campaignPrice": 2333500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2960000,
-      "previousCampaignPrice": 2320000,
+      "previousListPrice": 2968000,
+      "previousCampaignPrice": 2328000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hatchback Hybrid",
       "version": "1.8 Hybrid Passion X-Pack e-CVT",
-      "listPrice": 3058500,
-      "campaignPrice": 2903000,
+      "listPrice": 3070000,
+      "campaignPrice": 2908500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3050000,
-      "previousCampaignPrice": 2894500,
+      "previousListPrice": 3058500,
+      "previousCampaignPrice": 2903000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hatchback Hybrid",
       "version": "Hybrid'e Özel ÖTV Oranı ile",
-      "listPrice": 2968000,
+      "listPrice": 2980500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2960000,
+      "previousListPrice": 2968000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Corolla Hatchback Hybrid",
       "version": "Standart",
-      "listPrice": 2328000,
+      "listPrice": 2333500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2320000,
+      "previousListPrice": 2328000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Yaris Cross Hybrid",
       "version": "1.5 Hybrid Flame 130 HP e-CVT",
-      "listPrice": 2935000,
-      "campaignPrice": 2545000,
+      "listPrice": 2943500,
+      "campaignPrice": 2549000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2926000,
+      "previousListPrice": 2935000,
       "previousCampaignPrice": 2545000,
       "firstSeenAt": "2026-10-07T14:48:42.344Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Yaris Cross Hybrid",
       "version": "1.5 Hybrid Flame X-Pack 130 HP e-CVT",
-      "listPrice": 3409000,
-      "campaignPrice": 2867000,
+      "listPrice": 3418000,
+      "campaignPrice": 2871000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3400000,
-      "previousCampaignPrice": 2858000,
+      "previousListPrice": 3409000,
+      "previousCampaignPrice": 2867000,
       "firstSeenAt": "2026-10-07T14:48:42.344Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Yaris Cross Hybrid",
       "version": "1.5 Hybrid Passion X-Pack 130 HP e-CVT*",
-      "listPrice": 3646000,
-      "campaignPrice": 3104000,
+      "listPrice": 3654500,
+      "campaignPrice": 3108000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 3637000,
-      "previousCampaignPrice": 3095000,
+      "previousListPrice": 3646000,
+      "previousCampaignPrice": 3104000,
       "firstSeenAt": "2026-10-07T14:48:42.344Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Yaris Cross Hybrid",
       "version": "Liste ı",
-      "listPrice": 2935000,
+      "listPrice": 2943500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2926000,
+      "previousListPrice": 2935000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-07T14:48:42.344Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Yaris Cross Hybrid",
       "version": "Standart",
-      "listPrice": 2545000,
+      "listPrice": 2549000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2388000,
+      "previousListPrice": 2545000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-07T14:48:42.344Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-11-01T14:34:11.295Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yaris Hybrid",
       "version": "1.5 Hybrid Flame e-CVT",
-      "listPrice": 2555000,
-      "campaignPrice": 2108500,
+      "listPrice": 2564000,
+      "campaignPrice": 2112500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2546500,
-      "previousCampaignPrice": 2100000,
+      "previousListPrice": 2555000,
+      "previousCampaignPrice": 2108500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yaris Hybrid",
       "version": "1.5 Hybrid Passion X-Pack Siyah Tavan e-CVT**",
-      "listPrice": 2956500,
-      "campaignPrice": 2584000,
+      "listPrice": 2965000,
+      "campaignPrice": 2588000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2947500,
-      "previousCampaignPrice": 2575000,
+      "previousListPrice": 2956500,
+      "previousCampaignPrice": 2584000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yaris Hybrid",
       "version": "Liste ı",
-      "listPrice": 2555000,
+      "listPrice": 2564000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2546500,
+      "previousListPrice": 2555000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yaris Hybrid",
       "version": "Standart",
-      "listPrice": 2108500,
+      "listPrice": 2112500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2100000,
+      "previousListPrice": 2108500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
@@ -494,7 +481,7 @@
       "previousListPrice": 8950000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-11-09T17:53:01.611Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-09T17:53:01.611Z"
     },
     {
@@ -507,7 +494,7 @@
       "previousListPrice": 10190000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-11-09T17:53:01.611Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-09T17:53:01.611Z"
     },
     {
@@ -520,7 +507,7 @@
       "previousListPrice": 8950000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-11-09T17:53:01.611Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-09T17:53:01.611Z"
     },
     {
@@ -533,7 +520,7 @@
       "previousListPrice": 5500000,
       "previousCampaignPrice": 4500000,
       "firstSeenAt": "2026-12-25T15:10:32.119Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-25T15:10:32.119Z"
     },
     {
@@ -546,7 +533,7 @@
       "previousListPrice": 6350000,
       "previousCampaignPrice": 5700000,
       "firstSeenAt": "2026-12-25T15:10:32.119Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-25T15:10:32.119Z"
     },
     {
@@ -559,7 +546,7 @@
       "previousListPrice": 6500000,
       "previousCampaignPrice": 5850000,
       "firstSeenAt": "2026-12-25T15:10:32.119Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-25T15:10:32.119Z"
     },
     {
@@ -572,7 +559,7 @@
       "previousListPrice": 6650000,
       "previousCampaignPrice": 5950000,
       "firstSeenAt": "2026-12-25T15:10:32.119Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-25T15:10:32.119Z"
     },
     {
@@ -585,7 +572,7 @@
       "previousListPrice": 5500000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-25T15:10:32.119Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-25T15:10:32.119Z"
     },
     {
@@ -598,502 +585,502 @@
       "previousListPrice": 4500000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-25T15:10:32.119Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-25T15:10:32.119Z"
     },
     {
       "brand": "Toyota",
       "model": "Land Cruiser Prado",
       "version": "Land Cruiser Prado 2.8 D-4D Mild Hybrid Power 8 A/T",
-      "listPrice": 17550000,
-      "campaignPrice": 12490000,
+      "listPrice": 20026000,
+      "campaignPrice": 15031000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 17500000,
-      "previousCampaignPrice": 13100000,
+      "previousListPrice": 17550000,
+      "previousCampaignPrice": 12490000,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-09-11T07:50:03.471Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Land Cruiser Prado",
       "version": "Standart",
-      "listPrice": 17550000,
+      "listPrice": 20026000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 17500000,
+      "previousListPrice": 17550000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-09-11T07:50:03.471Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Land Cruiser Prado",
       "version": "Tüzel Müşterilere Özel ***",
-      "listPrice": 12312500,
+      "listPrice": 14185500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 12367000,
+      "previousListPrice": 12312500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-09-11T07:50:03.471Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Hilux",
       "version": "2.8 D-4D Mild Hybrid Power 4X4 Adventure A/T",
-      "listPrice": 4341000,
-      "campaignPrice": 4116000,
+      "listPrice": 4475500,
+      "campaignPrice": 4241000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 4325000,
-      "previousCampaignPrice": 4109000,
+      "previousListPrice": 4341000,
+      "previousCampaignPrice": 4116000,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Hilux",
       "version": "2.8 D-4D Mild Hybrid Power 4X4 Hi-Cruiser A/T",
-      "listPrice": 4864000,
-      "campaignPrice": 4397000,
+      "listPrice": 5014000,
+      "campaignPrice": 4530000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 4850000,
-      "previousCampaignPrice": 4390000,
+      "previousListPrice": 4864000,
+      "previousCampaignPrice": 4397000,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Hilux",
       "version": "2.8 D-4D Mild Hybrid Power 4x4 Invincible A/T",
-      "listPrice": 5804000,
-      "campaignPrice": 4970000,
+      "listPrice": 5982000,
+      "campaignPrice": 5113000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 5510000,
-      "previousCampaignPrice": 4729000,
+      "previousListPrice": 5804000,
+      "previousCampaignPrice": 4970000,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Hilux",
       "version": "Liste ı",
-      "listPrice": 4341000,
+      "listPrice": 4475500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 4325000,
+      "previousListPrice": 4341000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Hilux",
       "version": "Standart",
-      "listPrice": 4116000,
+      "listPrice": 4241000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 4109000,
+      "previousListPrice": 4116000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-09-28T15:55:43.136Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Hilux",
       "version": "Vergi Levhalı Müşterilere Özel Kredi Kampanyalı",
-      "listPrice": 4779500,
+      "listPrice": 4919500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 4551000,
+      "previousListPrice": 4779500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-15T12:56:17.360Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Yeni Hilux",
       "version": "ÇKS Belgeli Müşterilere Özel Kredi Kampanyalı",
-      "listPrice": 4779500,
+      "listPrice": 4919500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 4551000,
+      "previousListPrice": 4779500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-15T12:56:17.360Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City",
       "version": "1.5 D 130 HP Dream A/T",
-      "listPrice": 2112000,
-      "campaignPrice": 1663500,
+      "listPrice": 2156000,
+      "campaignPrice": 1700000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2101000,
+      "previousListPrice": 2112000,
       "previousCampaignPrice": 1663500,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City",
       "version": "1.5 D 130 HP Flame X-Pack A/T",
-      "listPrice": 2379500,
-      "campaignPrice": 1840000,
+      "listPrice": 2391500,
+      "campaignPrice": 1854000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2368500,
+      "previousListPrice": 2379500,
       "previousCampaignPrice": 1840000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City",
       "version": "1.5 D 130 HP Passion X-Pack A/T",
-      "listPrice": 2485500,
-      "campaignPrice": 1885000,
+      "listPrice": 2555500,
+      "campaignPrice": 1940000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2474500,
+      "previousListPrice": 2485500,
       "previousCampaignPrice": 1885000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City",
       "version": "Liste ı",
-      "listPrice": 2112000,
+      "listPrice": 2156000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2101000,
+      "previousListPrice": 2112000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City",
       "version": "Kredi Kampanyalı *",
-      "listPrice": 1663500,
+      "listPrice": 1700000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1711000,
+      "previousListPrice": 1663500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-11-01T14:34:11.295Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City",
       "version": "Vergi Levhalı Müşterilere Özel Kredi Kampanyalı *",
-      "listPrice": 1597500,
+      "listPrice": 1620500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1598500,
+      "previousListPrice": 1597500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-01T14:49:47.279Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City",
       "version": "ÇKS Belgeli Müşterilere Özel Kredi Kampanyalı *",
-      "listPrice": 1597500,
+      "listPrice": 1620500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1598500,
+      "previousListPrice": 1597500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-15T12:56:17.360Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City Cargo",
       "version": "1.5 D 100 HP Vision",
-      "listPrice": 1518000,
-      "campaignPrice": 1275000,
+      "listPrice": 1613000,
+      "campaignPrice": 1345000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1475000,
-      "previousCampaignPrice": 1216000,
+      "previousListPrice": 1518000,
+      "previousCampaignPrice": 1275000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City Cargo",
       "version": "1.5 D 100 HP Dream",
-      "listPrice": 1574500,
-      "campaignPrice": 1330000,
+      "listPrice": 1673000,
+      "campaignPrice": 1403500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1530500,
-      "previousCampaignPrice": 1270000,
+      "previousListPrice": 1574500,
+      "previousCampaignPrice": 1330000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City Cargo",
       "version": "Liste ı",
-      "listPrice": 1518000,
+      "listPrice": 1613000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1475000,
+      "previousListPrice": 1518000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace City Cargo",
       "version": "Kredi Kampanyalı *",
-      "listPrice": 1275000,
+      "listPrice": 1345000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1216000,
+      "previousListPrice": 1275000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Verso",
       "version": "2.2 D 180 HP Passion A/T",
-      "listPrice": 2518000,
-      "campaignPrice": 2280000,
+      "listPrice": 2572000,
+      "campaignPrice": 2324000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2507000,
-      "previousCampaignPrice": 2324000,
+      "previousListPrice": 2518000,
+      "previousCampaignPrice": 2280000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Verso",
       "version": "2.2 D 180 HP Passion X-Pack A/T",
-      "listPrice": 2591000,
-      "campaignPrice": 2346000,
+      "listPrice": 2648500,
+      "campaignPrice": 2393000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2580000,
-      "previousCampaignPrice": 2392000,
+      "previousListPrice": 2591000,
+      "previousCampaignPrice": 2346000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Verso",
       "version": "Liste ı",
-      "listPrice": 2518000,
+      "listPrice": 2572000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2507000,
+      "previousListPrice": 2518000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Verso",
       "version": "Standart",
-      "listPrice": 2280000,
+      "listPrice": 2324000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2324000,
+      "previousListPrice": 2280000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Cargo",
       "version": "2.2 D 150 HP Flame M/T",
-      "listPrice": 1806000,
-      "campaignPrice": 1635000,
+      "listPrice": 1882000,
+      "campaignPrice": 1723000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1795000,
-      "previousCampaignPrice": 1625000,
+      "previousListPrice": 1806000,
+      "previousCampaignPrice": 1635000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Cargo",
       "version": "2.2 D 150 HP Flame A/T",
-      "listPrice": 1867000,
-      "campaignPrice": 1695000,
+      "listPrice": 1946000,
+      "campaignPrice": 1786000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1855000,
-      "previousCampaignPrice": 1685000,
+      "previousListPrice": 1867000,
+      "previousCampaignPrice": 1695000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Cargo",
       "version": "Standart",
-      "listPrice": 1806000,
+      "listPrice": 1882000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1795000,
+      "previousListPrice": 1806000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Cargo",
       "version": "Kredi Kampanyalı *",
-      "listPrice": 1635000,
+      "listPrice": 1723000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1625000,
+      "previousListPrice": 1635000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max",
       "version": "2.2D 140 HP M/T 13 M³",
-      "listPrice": 2004000,
-      "campaignPrice": 1645000,
+      "listPrice": 2103000,
+      "campaignPrice": 1745000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1985000,
-      "previousCampaignPrice": 1630000,
+      "previousListPrice": 2004000,
+      "previousCampaignPrice": 1645000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max",
       "version": "2.2D 180 HP M/T 15 M³",
-      "listPrice": 2143000,
-      "campaignPrice": 1754000,
+      "listPrice": 2171500,
+      "campaignPrice": 1813500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2080000,
-      "previousCampaignPrice": 1705000,
+      "previousListPrice": 2143000,
+      "previousCampaignPrice": 1754000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-12T00:51:22.961Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max",
       "version": "2.2D 180 HP M/T 17 M³",
-      "listPrice": 2134000,
-      "campaignPrice": 1758000,
+      "listPrice": 2223000,
+      "campaignPrice": 1865000,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2115000,
-      "previousCampaignPrice": 1743000,
+      "previousListPrice": 2134000,
+      "previousCampaignPrice": 1758000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max",
       "version": "2.2D 140 HP M/T 15 M³ 4.25T",
-      "listPrice": 2121000,
-      "campaignPrice": 1737000,
+      "listPrice": 2171500,
+      "campaignPrice": 1813500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2061000,
-      "previousCampaignPrice": 1690000,
+      "previousListPrice": 2121000,
+      "previousCampaignPrice": 1737000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max",
       "version": "Liste ı",
-      "listPrice": 2004000,
+      "listPrice": 2103000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1985000,
+      "previousListPrice": 2004000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max",
       "version": "Kredi Kampanyalı *",
-      "listPrice": 1645000,
+      "listPrice": 1745000,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1630000,
+      "previousListPrice": 1645000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max Kamyonet",
       "version": "2.2 D 140 HP L4 Kasalı M/T",
-      "listPrice": 2156000,
-      "campaignPrice": 1737000,
+      "listPrice": 2171500,
+      "campaignPrice": 1813500,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2095000,
-      "previousCampaignPrice": 1690000,
+      "previousListPrice": 2156000,
+      "previousCampaignPrice": 1737000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max Kamyonet",
       "version": "Standart",
-      "listPrice": 2156000,
+      "listPrice": 2171500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 2095000,
+      "previousListPrice": 2156000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Toyota",
       "model": "Proace Max Kamyonet",
       "version": "Kredi Kampanyalı *",
-      "listPrice": 1737000,
+      "listPrice": 1813500,
       "campaignPrice": null,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "previousListPrice": 1690000,
+      "previousListPrice": 1737000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-02T05:00:32.725Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Volkswagen",
@@ -1105,7 +1092,7 @@
       "previousListPrice": 2772150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1118,7 +1105,7 @@
       "previousListPrice": 4924150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1131,7 +1118,7 @@
       "previousListPrice": 6683150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1144,7 +1131,7 @@
       "previousListPrice": 3475150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1157,7 +1144,7 @@
       "previousListPrice": 4443150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1170,7 +1157,7 @@
       "previousListPrice": 4740150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1183,7 +1170,7 @@
       "previousListPrice": 3126150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1196,7 +1183,7 @@
       "previousListPrice": 4415150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1209,7 +1196,7 @@
       "previousListPrice": 10717150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-09-15T12:57:49.131Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1222,7 +1209,7 @@
       "previousListPrice": 2343000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1235,7 +1222,7 @@
       "previousListPrice": 2541150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1248,7 +1235,7 @@
       "previousListPrice": 2692150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1261,7 +1248,7 @@
       "previousListPrice": 3039000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1274,7 +1261,7 @@
       "previousListPrice": 2051150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1287,7 +1274,7 @@
       "previousListPrice": 2331150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1300,7 +1287,7 @@
       "previousListPrice": 2891150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1313,7 +1300,7 @@
       "previousListPrice": 2951150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1326,7 +1313,7 @@
       "previousListPrice": 3156150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1339,7 +1326,7 @@
       "previousListPrice": 2326000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1352,7 +1339,7 @@
       "previousListPrice": 2680150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1365,7 +1352,7 @@
       "previousListPrice": 3023150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1378,7 +1365,7 @@
       "previousListPrice": 3214150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1391,7 +1378,7 @@
       "previousListPrice": 3428150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1404,7 +1391,7 @@
       "previousListPrice": 2838000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1417,7 +1404,7 @@
       "previousListPrice": 3411000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1430,7 +1417,7 @@
       "previousListPrice": 3523000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1443,7 +1430,7 @@
       "previousListPrice": 3223150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1456,7 +1443,7 @@
       "previousListPrice": 4145150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1469,7 +1456,7 @@
       "previousListPrice": 4421150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1482,7 +1469,7 @@
       "previousListPrice": 6441000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1495,7 +1482,7 @@
       "previousListPrice": 6272150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1508,7 +1495,7 @@
       "previousListPrice": 4082000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1521,7 +1508,7 @@
       "previousListPrice": 4938000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1534,7 +1521,7 @@
       "previousListPrice": 4838150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1547,7 +1534,7 @@
       "previousListPrice": 3708000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1560,7 +1547,7 @@
       "previousListPrice": 4431000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1573,7 +1560,7 @@
       "previousListPrice": 4525150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1586,7 +1573,7 @@
       "previousListPrice": 4650150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1599,7 +1586,7 @@
       "previousListPrice": 6826150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1612,7 +1599,7 @@
       "previousListPrice": 6866150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1625,7 +1612,7 @@
       "previousListPrice": 6990150,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-25T09:27:49.051Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -1638,7 +1625,7 @@
       "previousListPrice": 2860100,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-12T00:51:22.961Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-12T00:51:22.961Z"
     },
     {
@@ -1651,7 +1638,7 @@
       "previousListPrice": 2860100,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-12T00:51:22.961Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-12T00:51:22.961Z"
     },
     {
@@ -1664,7 +1651,7 @@
       "previousListPrice": 3183000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-12T00:51:22.961Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-12T00:51:22.961Z"
     },
     {
@@ -1677,7 +1664,7 @@
       "previousListPrice": 2888700,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-12T00:51:22.961Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-12T00:51:22.961Z"
     },
     {
@@ -1690,7 +1677,7 @@
       "previousListPrice": 2039500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1703,7 +1690,7 @@
       "previousListPrice": 2360000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-12T11:24:55.741Z"
     },
     {
@@ -1716,7 +1703,7 @@
       "previousListPrice": 2695000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-12T11:24:55.741Z"
     },
     {
@@ -1729,7 +1716,7 @@
       "previousListPrice": 2353000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-12T11:24:55.741Z"
     },
     {
@@ -1742,7 +1729,7 @@
       "previousListPrice": 2580000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1755,7 +1742,7 @@
       "previousListPrice": 2201500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1768,7 +1755,7 @@
       "previousListPrice": 2355000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1781,7 +1768,7 @@
       "previousListPrice": 2685000,
       "previousCampaignPrice": 2370000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-02T17:30:00.327Z"
     },
     {
@@ -1794,7 +1781,7 @@
       "previousListPrice": 2802000,
       "previousCampaignPrice": 2685000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-02T17:30:00.327Z"
     },
     {
@@ -1807,7 +1794,7 @@
       "previousListPrice": 2968500,
       "previousCampaignPrice": 2800000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1820,7 +1807,7 @@
       "previousListPrice": 2908500,
       "previousCampaignPrice": 2702000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1833,7 +1820,7 @@
       "previousListPrice": 3324500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1846,7 +1833,7 @@
       "previousListPrice": 3384500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -1859,7 +1846,7 @@
       "previousListPrice": 3514500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -1872,7 +1859,7 @@
       "previousListPrice": 3357000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1885,7 +1872,7 @@
       "previousListPrice": 3674000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1898,7 +1885,7 @@
       "previousListPrice": 3573500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -1911,7 +1898,7 @@
       "previousListPrice": 3717000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -1924,7 +1911,7 @@
       "previousListPrice": 1656500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1937,7 +1924,7 @@
       "previousListPrice": 1944000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1950,7 +1937,7 @@
       "previousListPrice": 2119000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1963,7 +1950,7 @@
       "previousListPrice": 1411000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1976,7 +1963,7 @@
       "previousListPrice": 1538000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -1989,7 +1976,7 @@
       "previousListPrice": 1524500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2002,7 +1989,7 @@
       "previousListPrice": 1684500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2015,7 +2002,7 @@
       "previousListPrice": 1752500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2028,7 +2015,7 @@
       "previousListPrice": 1832500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2041,7 +2028,7 @@
       "previousListPrice": 2200000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-11-02T17:30:00.327Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-02T17:30:00.327Z"
     },
     {
@@ -2054,7 +2041,7 @@
       "previousListPrice": 2590000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-22T15:23:35.286Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-22T15:23:35.286Z"
     },
     {
@@ -2067,7 +2054,7 @@
       "previousListPrice": 1845000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -2080,7 +2067,7 @@
       "previousListPrice": 1948500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -2093,7 +2080,7 @@
       "previousListPrice": 1851500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -2106,7 +2093,7 @@
       "previousListPrice": 1935000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -2119,7 +2106,7 @@
       "previousListPrice": 2038500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-25T09:27:49.051Z"
     },
     {
@@ -2132,7 +2119,7 @@
       "previousListPrice": 2514000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-16T18:22:41.621Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-16T18:22:41.621Z"
     },
     {
@@ -2145,7 +2132,7 @@
       "previousListPrice": 2584000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-16T18:22:41.621Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-16T18:22:41.621Z"
     },
     {
@@ -2158,7 +2145,7 @@
       "previousListPrice": 1630000,
       "previousCampaignPrice": 1420000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-01T14:49:47.279Z"
     },
     {
@@ -2171,7 +2158,7 @@
       "previousListPrice": 1795000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-01T14:49:47.279Z"
     },
     {
@@ -2184,294 +2171,34 @@
       "previousListPrice": 600000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-28T18:11:44.093Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-28T18:11:44.093Z"
     },
     {
       "brand": "Hyundai",
-      "model": "Fiyat Teklifi Alın",
-      "version": "Size özel fiyat teklifleriyle ilgilendiğiniz Hyundai modeline bir adım daha yaklaşın. Elektrik",
-      "listPrice": 1520000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "Elektrik",
-      "version": "INSTER KONA Elektrik",
-      "listPrice": 1520000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "INSTER",
-      "version": "KONA Elektrik YENİ",
-      "listPrice": 1520000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "INSTER",
-      "version": "Standart",
-      "listPrice": 1520000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "KONA Elektrik",
-      "version": "Standart",
-      "listPrice": 2349000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "YENİ",
-      "version": "IONIQ 3",
-      "listPrice": 1799000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "IONIQ 3",
-      "version": "Standart",
-      "listPrice": 1799000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "IONIQ 5",
-      "version": "Standart",
-      "listPrice": 3350000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "YENİ",
-      "version": "Yeni IONIQ 6",
-      "listPrice": 3243000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "Yeni IONIQ 6",
-      "version": "Standart",
-      "listPrice": 3243000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "IONIQ 9",
-      "version": "Standart",
-      "listPrice": 6040000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "Benzin & Dizel",
-      "version": "YERLİ ÜRETİM i20",
-      "listPrice": 1575000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "YERLİ ÜRETİM",
-      "version": "i20 i30",
-      "listPrice": 1575000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "YERLİ ÜRETİM",
-      "version": "i20",
-      "listPrice": 1575000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "i20",
-      "version": "Standart",
-      "listPrice": 1575000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "i30",
-      "version": "Standart",
-      "listPrice": 1999000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "YERLİ ÜRETİM",
-      "version": "Standart",
-      "listPrice": 1645000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "BAYON",
-      "version": "Standart",
-      "listPrice": 1645000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "KONA",
-      "version": "Standart",
+      "model": "1 Ocak 2026 tarihi itibari ile yürürlüğe giren araç tescillerindeki binde 2’lik harç tutarları fiyatlara dahil değildir.",
+      "version": "Önerilen Metalik/Sedefli Renk Opsiyon Fiyatı 10.000 TL.",
       "listPrice": 2385000,
       "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
+      "sourceUrl": "https://www.hyundai.com/tr/tr/satis/fiyat-listesi.html",
       "previousListPrice": null,
       "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "firstSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Hyundai",
-      "model": "TUCSON",
-      "version": "Standart",
-      "listPrice": 2349000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "Hibrit",
-      "version": "SANTA FE Hibrit",
+      "model": "1 Ocak 2026 tarihi itibari ile yürürlüğe giren araç tescillerindeki binde 2’lik harç tutarları fiyatlara dahil değildir.",
+      "version": "Önerilen Metalik/Sedefli Renk Opsiyon Fiyatı 21.000 TL.",
       "listPrice": 6180000,
       "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
+      "sourceUrl": "https://www.hyundai.com/tr/tr/satis/fiyat-listesi.html",
       "previousListPrice": null,
       "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
-    },
-    {
-      "brand": "Hyundai",
-      "model": "SANTA FE Hibrit",
-      "version": "Standart",
-      "listPrice": 6180000,
-      "campaignPrice": null,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "previousListPrice": null,
-      "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "firstSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Kia",
@@ -2483,7 +2210,7 @@
       "previousListPrice": 2549000,
       "previousCampaignPrice": 2349000,
       "firstSeenAt": "2026-10-02T14:11:13.138Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-20T13:01:26.332Z"
     },
     {
@@ -2496,7 +2223,7 @@
       "previousListPrice": 3215000,
       "previousCampaignPrice": 2965000,
       "firstSeenAt": "2026-10-02T14:11:13.138Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-02T14:11:13.138Z"
     },
     {
@@ -2509,7 +2236,7 @@
       "previousListPrice": 3399000,
       "previousCampaignPrice": 3149000,
       "firstSeenAt": "2026-10-02T14:11:13.138Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-02T14:11:13.138Z"
     },
     {
@@ -2522,7 +2249,7 @@
       "previousListPrice": 1769000,
       "previousCampaignPrice": 1699000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2535,7 +2262,7 @@
       "previousListPrice": 1969000,
       "previousCampaignPrice": 1899000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2548,7 +2275,7 @@
       "previousListPrice": 2179000,
       "previousCampaignPrice": 2079000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2561,7 +2288,7 @@
       "previousListPrice": 1460000,
       "previousCampaignPrice": 1460000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-13T10:55:14.074Z"
     },
     {
@@ -2574,7 +2301,7 @@
       "previousListPrice": 1460000,
       "previousCampaignPrice": 1460000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2587,7 +2314,7 @@
       "previousListPrice": 1960000,
       "previousCampaignPrice": 1855000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2600,7 +2327,7 @@
       "previousListPrice": 1995000,
       "previousCampaignPrice": 1895000,
       "firstSeenAt": "2026-09-11T07:50:03.471Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2613,7 +2340,7 @@
       "previousListPrice": 2290000,
       "previousCampaignPrice": 2190000,
       "firstSeenAt": "2026-09-15T12:57:49.131Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-15T12:57:49.131Z"
     },
     {
@@ -2626,7 +2353,7 @@
       "previousListPrice": 1960000,
       "previousCampaignPrice": 1960000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2639,7 +2366,7 @@
       "previousListPrice": 2249000,
       "previousCampaignPrice": 2099000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-17T17:08:09.288Z"
     },
     {
@@ -2652,7 +2379,7 @@
       "previousListPrice": 2550000,
       "previousCampaignPrice": 2387000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-13T10:55:14.074Z"
     },
     {
@@ -2665,7 +2392,7 @@
       "previousListPrice": 2750000,
       "previousCampaignPrice": 2600000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2678,7 +2405,7 @@
       "previousListPrice": 3075000,
       "previousCampaignPrice": 2975000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2691,7 +2418,7 @@
       "previousListPrice": 3340000,
       "previousCampaignPrice": 3240000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-13T10:55:14.074Z"
     },
     {
@@ -2704,7 +2431,7 @@
       "previousListPrice": 3140000,
       "previousCampaignPrice": 2990000,
       "firstSeenAt": "2026-11-01T14:34:11.295Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2717,7 +2444,7 @@
       "previousListPrice": 3500000,
       "previousCampaignPrice": 3250000,
       "firstSeenAt": "2026-10-22T13:22:44.971Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-22T13:22:44.971Z"
     },
     {
@@ -2730,7 +2457,7 @@
       "previousListPrice": 5980000,
       "previousCampaignPrice": 5780000,
       "firstSeenAt": "2026-12-02T05:00:32.725Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -2743,7 +2470,7 @@
       "previousListPrice": 6390000,
       "previousCampaignPrice": 6190000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2756,7 +2483,7 @@
       "previousListPrice": 6530000,
       "previousCampaignPrice": 6330000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2769,7 +2496,7 @@
       "previousListPrice": 2450000,
       "previousCampaignPrice": 2450000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-13T10:55:14.074Z"
     },
     {
@@ -2782,7 +2509,7 @@
       "previousListPrice": 2485000,
       "previousCampaignPrice": 2485000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-02T14:11:13.138Z"
     },
     {
@@ -2795,7 +2522,7 @@
       "previousListPrice": 2399000,
       "previousCampaignPrice": 2399000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-02T14:11:13.138Z"
     },
     {
@@ -2808,7 +2535,7 @@
       "previousListPrice": 2485000,
       "previousCampaignPrice": 2485000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-02T14:11:13.138Z"
     },
     {
@@ -2821,7 +2548,7 @@
       "previousListPrice": 3760000,
       "previousCampaignPrice": 3760000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2834,7 +2561,7 @@
       "previousListPrice": 2299000,
       "previousCampaignPrice": 2199000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2847,7 +2574,7 @@
       "previousListPrice": 3760000,
       "previousCampaignPrice": 3760000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -2860,7 +2587,7 @@
       "previousListPrice": 6540000,
       "previousCampaignPrice": 6340000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2873,7 +2600,7 @@
       "previousListPrice": 7870000,
       "previousCampaignPrice": 7670000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -2886,7 +2613,7 @@
       "previousListPrice": 800000,
       "previousCampaignPrice": 800000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-13T10:55:14.074Z"
     },
     {
@@ -2899,7 +2626,7 @@
       "previousListPrice": 2844500,
       "previousCampaignPrice": 2249000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-22T12:55:47.579Z"
     },
     {
@@ -2912,7 +2639,7 @@
       "previousListPrice": 3298200,
       "previousCampaignPrice": 2790800,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-10T15:51:53.103Z"
     },
     {
@@ -2925,7 +2652,7 @@
       "previousListPrice": 3510300,
       "previousCampaignPrice": 2981900,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-10T15:51:53.103Z"
     },
     {
@@ -2938,7 +2665,7 @@
       "previousListPrice": 3831100,
       "previousCampaignPrice": 3562000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -2951,7 +2678,7 @@
       "previousListPrice": 3949000,
       "previousCampaignPrice": 3671600,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -2964,7 +2691,7 @@
       "previousListPrice": 3993600,
       "previousCampaignPrice": 3593600,
       "firstSeenAt": "2026-10-12T17:03:26.344Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -2977,7 +2704,7 @@
       "previousListPrice": 4541600,
       "previousCampaignPrice": 4141600,
       "firstSeenAt": "2026-10-12T17:03:26.344Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -2990,7 +2717,7 @@
       "previousListPrice": 2351600,
       "previousCampaignPrice": 2036700,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-01T14:34:11.295Z"
     },
     {
@@ -3003,7 +2730,7 @@
       "previousListPrice": 2620700,
       "previousCampaignPrice": 2155400,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-10T15:51:53.103Z"
     },
     {
@@ -3016,7 +2743,7 @@
       "previousListPrice": 2861400,
       "previousCampaignPrice": 2761400,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-10T15:51:53.103Z"
     },
     {
@@ -3029,7 +2756,7 @@
       "previousListPrice": 5098300,
       "previousCampaignPrice": 4998300,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-12T11:49:06.121Z"
     },
     {
@@ -3042,7 +2769,7 @@
       "previousListPrice": 5615600,
       "previousCampaignPrice": 5515600,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-12T11:49:06.121Z"
     },
     {
@@ -3055,7 +2782,7 @@
       "previousListPrice": 1970000,
       "previousCampaignPrice": 1880000,
       "firstSeenAt": "2026-11-06T15:38:35.930Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-06T15:38:35.930Z"
     },
     {
@@ -3068,7 +2795,7 @@
       "previousListPrice": 2306000,
       "previousCampaignPrice": 2200800,
       "firstSeenAt": "2026-12-21T17:13:36.259Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-21T17:13:36.259Z"
     },
     {
@@ -3081,7 +2808,7 @@
       "previousListPrice": 2810000,
       "previousCampaignPrice": 2680000,
       "firstSeenAt": "2026-11-06T15:38:35.930Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-06T15:38:35.930Z"
     },
     {
@@ -3094,7 +2821,7 @@
       "previousListPrice": 1442400,
       "previousCampaignPrice": 1187800,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3107,7 +2834,7 @@
       "previousListPrice": 1649400,
       "previousCampaignPrice": 1599400,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3120,7 +2847,7 @@
       "previousListPrice": 1791800,
       "previousCampaignPrice": 1741800,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3133,7 +2860,7 @@
       "previousListPrice": 1878000,
       "previousCampaignPrice": 1828000,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3146,7 +2873,7 @@
       "previousListPrice": 2289700,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-10T15:51:53.103Z"
     },
     {
@@ -3159,7 +2886,7 @@
       "previousListPrice": 2268400,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-10T15:51:53.103Z"
     },
     {
@@ -3172,7 +2899,7 @@
       "previousListPrice": 2486500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-01T14:49:47.279Z"
     },
     {
@@ -3185,7 +2912,7 @@
       "previousListPrice": 3147200,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-12T11:24:55.741Z"
     },
     {
@@ -3195,10 +2922,10 @@
       "listPrice": 575250,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 575250,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3208,10 +2935,10 @@
       "listPrice": 575250,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 575250,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3221,10 +2948,10 @@
       "listPrice": 575250,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 575250,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3234,10 +2961,10 @@
       "listPrice": 581750,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 581750,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3247,50 +2974,50 @@
       "listPrice": 1137500,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1137500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
       "brand": "Honda",
       "model": "NAKED",
-      "version": "CL250 250.000 TL’ye kadar vade farksız 12 ay taksit fırsatı.",
-      "listPrice": 869250,
+      "version": "CL250 CB650R",
+      "listPrice": 886750,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
       "previousListPrice": null,
       "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "firstSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Honda",
       "model": "CB650R",
       "version": "Standart",
-      "listPrice": 869250,
+      "listPrice": 886750,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 869250,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Honda",
       "model": "ADVENTURE",
-      "version": "CRF250 Rally 300.000 TL’ye kadar vade farksız 12 ay taksit fırsatı.",
+      "version": "CRF250 Rally NC750X",
       "listPrice": 881000,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
       "previousListPrice": null,
       "previousCampaignPrice": null,
-      "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "firstSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Honda",
@@ -3299,10 +3026,10 @@
       "listPrice": 881000,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 881000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3312,10 +3039,10 @@
       "listPrice": 881000,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 881000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3325,10 +3052,10 @@
       "listPrice": 1167500,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1167500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3338,10 +3065,10 @@
       "listPrice": 1167500,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1167500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3351,10 +3078,10 @@
       "listPrice": 1182250,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1182250,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3364,10 +3091,10 @@
       "listPrice": 1433000,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1433000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3377,10 +3104,10 @@
       "listPrice": 1433000,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1433000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3390,50 +3117,50 @@
       "listPrice": 1597500,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1597500,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
       "brand": "Honda",
       "model": "SUPERSPORT",
       "version": "CBR500R CBR650R",
-      "listPrice": 635750,
+      "listPrice": 648500,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 635750,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Honda",
       "model": "CBR500R",
       "version": "Standart",
-      "listPrice": 635750,
+      "listPrice": 648500,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 635750,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Honda",
       "model": "CBR650R",
       "version": "Standart",
-      "listPrice": 885750,
+      "listPrice": 903500,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 885750,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-12-31T15:48:12.855Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "Honda",
@@ -3442,10 +3169,10 @@
       "listPrice": 1338000,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1338000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3455,10 +3182,10 @@
       "listPrice": 1338000,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 1338000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3468,10 +3195,10 @@
       "listPrice": 2534250,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 2534250,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
@@ -3481,76 +3208,76 @@
       "listPrice": 2914750,
       "campaignPrice": null,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "previousListPrice": null,
+      "previousListPrice": 2914750,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-31T15:48:12.855Z"
     },
     {
       "brand": "BYD",
       "model": "BYD SEAL",
       "version": "BYD SEAL 390 kW AWD Excellence",
-      "listPrice": 4077000,
-      "campaignPrice": 3772000,
+      "listPrice": 4089000,
+      "campaignPrice": 3784000,
       "sourceUrl": "https://www.bydauto.com.tr/fiyat-listesi",
       "previousListPrice": 4077000,
       "previousCampaignPrice": 3772000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-10-01T14:49:47.279Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "BYD",
       "model": "BYD TANG",
       "version": "BYD TANG 380 kW AWD Flagship",
-      "listPrice": 5418000,
+      "listPrice": 5430000,
       "campaignPrice": null,
       "sourceUrl": "https://www.bydauto.com.tr/fiyat-listesi",
       "previousListPrice": 5418000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-08-13T10:55:14.074Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "BYD",
       "model": "BYD SEAL",
       "version": "BYD TANG BYD SEAL",
-      "listPrice": 4077000,
-      "campaignPrice": 3772000,
+      "listPrice": 4089000,
+      "campaignPrice": 3784000,
       "sourceUrl": "https://www.bydauto.com.tr/fiyat-listesi",
       "previousListPrice": 4077000,
       "previousCampaignPrice": 3772000,
       "firstSeenAt": "2026-11-01T14:34:11.295Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-11-01T14:34:11.295Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "BYD",
       "model": "BYD SEAL",
       "version": "Model Donanım ÖTV Oranı Test Sürüş",
-      "listPrice": 4077000,
-      "campaignPrice": 3772000,
+      "listPrice": 4089000,
+      "campaignPrice": 3784000,
       "sourceUrl": "https://www.bydauto.com.tr/fiyat-listesi",
       "previousListPrice": 4077000,
       "previousCampaignPrice": 3772000,
       "firstSeenAt": "2026-10-01T14:49:47.279Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-10-01T14:49:47.279Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "BYD",
       "model": "BYD TANG",
       "version": "Model Donanım ÖTV Oranı Test Sürüş",
-      "listPrice": 5418000,
+      "listPrice": 5430000,
       "campaignPrice": null,
       "sourceUrl": "https://www.bydauto.com.tr/fiyat-listesi",
       "previousListPrice": 5418000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-01T14:49:47.279Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
-      "lastChangedAt": "2026-10-01T14:49:47.279Z"
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
+      "lastChangedAt": "2027-01-01T16:07:17.983Z"
     },
     {
       "brand": "MG",
@@ -3562,7 +3289,7 @@
       "previousListPrice": 2685000,
       "previousCampaignPrice": 2349000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-11-02T17:30:00.327Z"
     },
     {
@@ -3575,7 +3302,7 @@
       "previousListPrice": 2565000,
       "previousCampaignPrice": 2385000,
       "firstSeenAt": "2026-10-20T13:01:26.332Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-20T13:01:26.332Z"
     },
     {
@@ -3588,7 +3315,7 @@
       "previousListPrice": 2697000,
       "previousCampaignPrice": 2612000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-01T14:49:47.279Z"
     },
     {
@@ -3601,7 +3328,7 @@
       "previousListPrice": 2790000,
       "previousCampaignPrice": 2750000,
       "firstSeenAt": "2026-10-20T13:01:26.332Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3614,7 +3341,7 @@
       "previousListPrice": 3295000,
       "previousCampaignPrice": 3145000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3627,7 +3354,7 @@
       "previousListPrice": 3495000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-10-20T13:01:26.332Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3640,7 +3367,7 @@
       "previousListPrice": 3330000,
       "previousCampaignPrice": 3180000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3653,7 +3380,7 @@
       "previousListPrice": 3480000,
       "previousCampaignPrice": 3330000,
       "firstSeenAt": "2026-08-13T10:55:14.074Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-12-02T05:00:32.725Z"
     },
     {
@@ -3666,7 +3393,7 @@
       "previousListPrice": 3150000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3679,7 +3406,7 @@
       "previousListPrice": 3150000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3692,7 +3419,7 @@
       "previousListPrice": 7615000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3705,7 +3432,7 @@
       "previousListPrice": 7615000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3718,7 +3445,7 @@
       "previousListPrice": 10740000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3731,7 +3458,7 @@
       "previousListPrice": 10740000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3744,7 +3471,7 @@
       "previousListPrice": 17265000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3757,7 +3484,7 @@
       "previousListPrice": 17265000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3770,7 +3497,7 @@
       "previousListPrice": 3150000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3783,7 +3510,7 @@
       "previousListPrice": 3150000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3796,7 +3523,7 @@
       "previousListPrice": 3305000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3809,7 +3536,7 @@
       "previousListPrice": 3385000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-17T12:52:48.099Z"
     },
     {
@@ -3822,7 +3549,7 @@
       "previousListPrice": 4180000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-02T14:11:13.138Z"
     },
     {
@@ -3835,7 +3562,7 @@
       "previousListPrice": 4330000,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-18T09:14:12.529Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-02T14:11:13.138Z"
     },
     {
@@ -3848,7 +3575,7 @@
       "previousListPrice": 8752146,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-12T11:24:55.741Z"
     },
     {
@@ -3861,7 +3588,7 @@
       "previousListPrice": 8452116,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3874,7 +3601,7 @@
       "previousListPrice": 9909876,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-12T11:24:55.741Z"
     },
     {
@@ -3887,7 +3614,7 @@
       "previousListPrice": 11166726,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-12T11:24:55.741Z"
     },
     {
@@ -3900,7 +3627,7 @@
       "previousListPrice": 11432016,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3913,7 +3640,7 @@
       "previousListPrice": 12778746,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3926,7 +3653,7 @@
       "previousListPrice": 15323946,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3939,7 +3666,7 @@
       "previousListPrice": 13299546,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3952,7 +3679,7 @@
       "previousListPrice": 15897246,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3965,7 +3692,7 @@
       "previousListPrice": 15195846,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3978,7 +3705,7 @@
       "previousListPrice": 17528946,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -3991,7 +3718,7 @@
       "previousListPrice": 17117346,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4004,7 +3731,7 @@
       "previousListPrice": 20118246,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4017,7 +3744,7 @@
       "previousListPrice": 23797446,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4030,7 +3757,7 @@
       "previousListPrice": 13404546,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4043,7 +3770,7 @@
       "previousListPrice": 15122346,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4056,7 +3783,7 @@
       "previousListPrice": 20265246,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4069,7 +3796,7 @@
       "previousListPrice": 23925546,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4082,7 +3809,7 @@
       "previousListPrice": 19280646,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4095,7 +3822,7 @@
       "previousListPrice": 25175046,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4108,7 +3835,7 @@
       "previousListPrice": 21588486,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4121,7 +3848,7 @@
       "previousListPrice": 27636486,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4134,7 +3861,7 @@
       "previousListPrice": 22709766,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4147,7 +3874,7 @@
       "previousListPrice": 25102025,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4160,7 +3887,7 @@
       "previousListPrice": 26588166,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4173,7 +3900,7 @@
       "previousListPrice": 35393286,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4186,7 +3913,7 @@
       "previousListPrice": 20152326,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4199,7 +3926,7 @@
       "previousListPrice": 25793286,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4212,7 +3939,7 @@
       "previousListPrice": 22091526,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4225,7 +3952,7 @@
       "previousListPrice": 27966726,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4238,7 +3965,7 @@
       "previousListPrice": 23777286,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4251,7 +3978,7 @@
       "previousListPrice": 32057183,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4264,7 +3991,7 @@
       "previousListPrice": 27306246,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4277,7 +4004,7 @@
       "previousListPrice": 12176196,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4290,7 +4017,7 @@
       "previousListPrice": 14262756,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4303,7 +4030,7 @@
       "previousListPrice": 18243306,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4316,7 +4043,7 @@
       "previousListPrice": 12414966,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4329,7 +4056,7 @@
       "previousListPrice": 14670996,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4342,7 +4069,7 @@
       "previousListPrice": 18549276,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4355,7 +4082,7 @@
       "previousListPrice": 22110726,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4368,7 +4095,7 @@
       "previousListPrice": 22867206,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4381,7 +4108,7 @@
       "previousListPrice": 24476166,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4394,7 +4121,7 @@
       "previousListPrice": 27191046,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4407,7 +4134,7 @@
       "previousListPrice": 32136966,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4420,7 +4147,7 @@
       "previousListPrice": 42355206,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4433,7 +4160,7 @@
       "previousListPrice": 48814086,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4446,7 +4173,7 @@
       "previousListPrice": 26434566,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4459,7 +4186,7 @@
       "previousListPrice": 54876442,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4472,7 +4199,7 @@
       "previousListPrice": 29187846,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4485,7 +4212,7 @@
       "previousListPrice": 31979526,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4498,7 +4225,7 @@
       "previousListPrice": 31361286,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4511,7 +4238,7 @@
       "previousListPrice": 32855046,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4524,7 +4251,7 @@
       "previousListPrice": 39234143,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4537,7 +4264,7 @@
       "previousListPrice": 34368006,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4550,7 +4277,7 @@
       "previousListPrice": 40644191,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-09-11T07:50:03.471Z"
     },
     {
@@ -4563,7 +4290,7 @@
       "previousListPrice": 37509126,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4576,7 +4303,7 @@
       "previousListPrice": 37217286,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4589,7 +4316,7 @@
       "previousListPrice": 38864646,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4602,7 +4329,7 @@
       "previousListPrice": 41736966,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4615,7 +4342,7 @@
       "previousListPrice": 41736966,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4628,7 +4355,7 @@
       "previousListPrice": 44428806,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4641,7 +4368,7 @@
       "previousListPrice": 44428806,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4654,7 +4381,7 @@
       "previousListPrice": 53176326,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4667,7 +4394,7 @@
       "previousListPrice": 56958726,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4680,7 +4407,7 @@
       "previousListPrice": 59808006,
       "previousCampaignPrice": null,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-10-05T16:26:43.870Z"
     },
     {
@@ -4693,280 +4420,283 @@
       "previousListPrice": 1909048,
       "previousCampaignPrice": 2219668,
       "firstSeenAt": "2026-08-12T11:24:55.741Z",
-      "lastSeenAt": "2026-12-31T15:48:12.855Z",
+      "lastSeenAt": "2027-01-01T16:07:17.983Z",
       "lastChangedAt": "2026-08-13T10:55:14.074Z"
     }
   ],
   "sources": {
     "Toyota": {
       "ok": true,
-      "count": 84,
+      "count": 83,
       "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-      "checkedAt": "2026-12-31T15:39:24.314Z"
+      "checkedAt": "2027-01-01T15:58:34.580Z"
     },
     "BMW": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:39:39.910Z",
+      "checkedAt": "2027-01-01T15:58:49.565Z",
       "preservedPrevious": false
     },
     "Mercedes-Benz": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:39:42.983Z",
+      "checkedAt": "2027-01-01T15:58:52.260Z",
       "preservedPrevious": false
     },
     "Audi": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:39:46.115Z",
+      "checkedAt": "2027-01-01T15:58:55.188Z",
       "preservedPrevious": false
     },
     "Volkswagen": {
       "ok": false,
       "count": 41,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:40:11.229Z",
+      "checkedAt": "2027-01-01T15:59:19.760Z",
       "preservedPrevious": true
     },
     "Škoda": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:40:21.772Z",
+      "checkedAt": "2027-01-01T15:59:31.739Z",
       "preservedPrevious": false
     },
     "Cupra": {
-      "ok": true,
+      "ok": false,
       "count": 4,
-      "sourceUrl": "https://www.cupraofficial.com.tr/cupra-sahipleri/fiyat-listesi",
-      "checkedAt": "2026-12-31T15:40:40.341Z"
+      "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
+      "checkedAt": "2027-01-01T15:59:51.587Z",
+      "preservedPrevious": true
     },
     "Renault": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:40:59.343Z",
+      "checkedAt": "2027-01-01T16:00:10.780Z",
       "preservedPrevious": false
     },
     "Dacia": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:41:13.464Z",
+      "checkedAt": "2027-01-01T16:00:25.663Z",
       "preservedPrevious": false
     },
     "Peugeot": {
-      "ok": true,
+      "ok": false,
       "count": 36,
-      "sourceUrl": "https://kampanya.peugeot.com.tr/fiyat-listesi/",
-      "checkedAt": "2026-12-31T15:41:25.862Z"
+      "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
+      "checkedAt": "2027-01-01T16:00:36.082Z",
+      "preservedPrevious": true
     },
     "Citroën": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:41:37.396Z",
+      "checkedAt": "2027-01-01T16:00:47.688Z",
       "preservedPrevious": false
     },
     "Opel": {
       "ok": false,
       "count": 3,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:41:59.181Z",
+      "checkedAt": "2027-01-01T16:01:09.700Z",
       "preservedPrevious": true
     },
     "Ford": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:42:13.382Z",
+      "checkedAt": "2027-01-01T16:01:23.646Z",
       "preservedPrevious": false
     },
     "Fiat": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:43:47.156Z",
+      "checkedAt": "2027-01-01T16:02:56.729Z",
       "preservedPrevious": false
     },
     "Hyundai": {
       "ok": true,
-      "count": 22,
-      "sourceUrl": "https://www.hyundai.com/tr/tr/teklif-al.html",
-      "checkedAt": "2026-12-31T15:44:06.680Z"
+      "count": 2,
+      "sourceUrl": "https://www.hyundai.com/tr/tr/satis/fiyat-listesi.html",
+      "checkedAt": "2027-01-01T16:03:16.501Z"
     },
     "Kia": {
       "ok": false,
       "count": 32,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:44:15.480Z",
+      "checkedAt": "2027-01-01T16:03:25.349Z",
       "preservedPrevious": true
     },
     "Nissan": {
       "ok": false,
       "count": 23,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:44:19.464Z",
+      "checkedAt": "2027-01-01T16:03:29.373Z",
       "preservedPrevious": true
     },
     "Honda": {
       "ok": true,
       "count": 23,
       "sourceUrl": "https://www.honda.com.tr/motosiklet/motosiklet-fiyat-listesi-2026",
-      "checkedAt": "2026-12-31T15:44:32.777Z"
+      "checkedAt": "2027-01-01T16:03:42.567Z"
     },
     "Chery": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:44:48.080Z",
+      "checkedAt": "2027-01-01T16:03:57.111Z",
       "preservedPrevious": false
     },
     "BYD": {
       "ok": true,
       "count": 5,
       "sourceUrl": "https://www.bydauto.com.tr/fiyat-listesi",
-      "checkedAt": "2026-12-31T15:44:57.581Z"
+      "checkedAt": "2027-01-01T16:04:06.654Z"
     },
     "MG": {
-      "ok": true,
+      "ok": false,
       "count": 8,
-      "sourceUrl": "https://www.mg-turkey.com/tr/fiyat-listesi.html",
-      "checkedAt": "2026-12-31T15:45:07.163Z"
+      "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
+      "checkedAt": "2027-01-01T16:04:15.916Z",
+      "preservedPrevious": true
     },
     "OMODA": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:45:15.221Z",
+      "checkedAt": "2027-01-01T16:04:23.967Z",
       "preservedPrevious": false
     },
     "JAECOO": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:45:23.261Z",
+      "checkedAt": "2027-01-01T16:04:31.631Z",
       "preservedPrevious": false
     },
     "Suzuki": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:45:28.069Z",
+      "checkedAt": "2027-01-01T16:04:34.589Z",
       "preservedPrevious": false
     },
     "Volvo": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:45:30.778Z",
+      "checkedAt": "2027-01-01T16:04:37.310Z",
       "preservedPrevious": false
     },
     "Lexus": {
       "ok": false,
       "count": 14,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:45:42.170Z",
+      "checkedAt": "2027-01-01T16:04:48.938Z",
       "preservedPrevious": true
     },
     "Porsche": {
       "ok": true,
       "count": 65,
       "sourceUrl": "https://www.porsche.com.tr/fiyat-listesi",
-      "checkedAt": "2026-12-31T15:45:55.828Z"
+      "checkedAt": "2027-01-01T16:05:03.007Z"
     },
     "Land Rover": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:46:05.997Z",
+      "checkedAt": "2027-01-01T16:05:13.019Z",
       "preservedPrevious": false
     },
     "Jaguar": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:46:10.365Z",
+      "checkedAt": "2027-01-01T16:05:16.914Z",
       "preservedPrevious": false
     },
     "Alfa Romeo": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:47:00.020Z",
+      "checkedAt": "2027-01-01T16:06:06.178Z",
       "preservedPrevious": false
     },
     "Togg": {
       "ok": true,
       "count": 1,
       "sourceUrl": "https://www.togg.com.tr/tr/price-list",
-      "checkedAt": "2026-12-31T15:47:08.808Z"
+      "checkedAt": "2027-01-01T16:06:15.230Z"
     },
     "DS Automobiles": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:47:19.128Z",
+      "checkedAt": "2027-01-01T16:06:25.381Z",
       "preservedPrevious": false
     },
     "MINI": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:47:30.835Z",
+      "checkedAt": "2027-01-01T16:06:36.188Z",
       "preservedPrevious": false
     },
     "Subaru": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:47:48.575Z",
+      "checkedAt": "2027-01-01T16:06:55.174Z",
       "preservedPrevious": false
     },
     "Mazda": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:47:52.745Z",
+      "checkedAt": "2027-01-01T16:06:58.779Z",
       "preservedPrevious": false
     },
     "Mitsubishi": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:48:03.709Z",
+      "checkedAt": "2027-01-01T16:07:09.211Z",
       "preservedPrevious": false
     },
     "KGM": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:48:04.107Z",
+      "checkedAt": "2027-01-01T16:07:09.312Z",
       "preservedPrevious": false
     },
     "DFSK": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:48:04.828Z",
+      "checkedAt": "2027-01-01T16:07:09.841Z",
       "preservedPrevious": false
     },
     "Skywell": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:48:09.496Z",
+      "checkedAt": "2027-01-01T16:07:14.334Z",
       "preservedPrevious": false
     },
     "Leapmotor": {
       "ok": false,
       "count": 0,
       "error": "Error: Geçerli fiyat kaydı çıkarılamadı.",
-      "checkedAt": "2026-12-31T15:48:12.721Z",
+      "checkedAt": "2027-01-01T16:07:17.818Z",
       "preservedPrevious": false
     }
   }
