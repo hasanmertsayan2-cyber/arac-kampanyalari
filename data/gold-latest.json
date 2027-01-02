@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:37:33.831Z",
+  "updatedAt": "2027-01-02T10:45:59.728Z",
   "source": "Döviz.com",
   "sourceUrl": "https://altin.doviz.com/gram-altin",
   "count": 30,
@@ -12,25 +12,25 @@
   },
   "bestSell": {
     "institution": "Dünya Katılım",
-    "buy": 5886.38,
+    "buy": 5842.27,
     "sell": 5934.52,
-    "spread": 48.14,
-    "spreadPercent": 0.82
+    "spread": 92.25,
+    "spreadPercent": 1.58
   },
   "bestSpread": {
-    "institution": "Dünya Katılım",
-    "buy": 5886.38,
-    "sell": 5934.52,
-    "spread": 48.14,
-    "spreadPercent": 0.82
+    "institution": "Odacı",
+    "buy": 6000,
+    "sell": 6062,
+    "spread": 62,
+    "spreadPercent": 1.03
   },
   "prices": [
     {
       "institution": "Dünya Katılım",
-      "buy": 5886.38,
+      "buy": 5842.27,
       "sell": 5934.52,
-      "spread": 48.14,
-      "spreadPercent": 0.82
+      "spread": 92.25,
+      "spreadPercent": 1.58
     },
     {
       "institution": "Misyon Bank",
@@ -69,10 +69,10 @@
     },
     {
       "institution": "Hepsipay",
-      "buy": 5850.51,
-      "sell": 6040.57,
-      "spread": 190.06,
-      "spreadPercent": 3.25
+      "buy": 5849.52,
+      "sell": 6039.33,
+      "spread": 189.81,
+      "spreadPercent": 3.24
     },
     {
       "institution": "Odacı",
